@@ -1,19 +1,17 @@
-2. Sachin – Software and Programming
-Branch 2
-sachin-software
+## SOFTWARE PART
 
-File: 02-Software.md
+## Responsibility: 
+Explain the programming logic and how the ESP32 processes sensor information.
 
-Responsibility: Explain the programming logic and how the ESP32 processes sensor information.
-Sections to prepare
-2.1 Software requirements
+## 2.1 Software requirements
 
 List the software and tools used:
 - MicroPython
 - Thonny IDE or the selected ESP32 development environment
 - Wokwi simulator
 - ESP32 MicroPython firmware
-2.2 Programming overview
+
+## 2.2 Programming overview
 
 Explain the role of the program:
 1. Initialize the ESP32.
@@ -30,13 +28,7 @@ The basic current difference is:
 I_{\text{diff}}=|I_{\text{supply}}-I_{\text{load}}|
 \]
 
-Explain that a difference above a calibrated threshold can indicate an abnormal condition requiring investigation.
-
-2.4 Complete MicroPython source code
-
-Add the complete project code here. Preserve the original code and explain the important functions.
-
-2.5 Code explanation
+## 2.5 Code explanation
 
 Divide the program into smaller sections:
 - Sensor initialization
@@ -46,7 +38,8 @@ Divide the program into smaller sections:
 - Touch sensor monitoring
 - LED and buzzer control
 - Serial monitor output
-2.6 Detection algorithm:
+
+## 2.6 Detection algorithm:
   
 1)Start ESP32
 
@@ -1231,12 +1224,16 @@ void loop() {
 ```
 
 
+## 2.7 Sample serial monitor output
 
-2.7 Sample serial monitor output
+## THEFT DETECTION WITHOUT PHYSICAL TAMPERING:
+<img width="1600" height="761" alt="Without tampering" src="https://github.com/user-attachments/assets/13c30263-d3a2-4b5b-9ef3-d147df6a329b" />
+## THEFT DETECTION WITH PHYSICAL TAMPERING:
+<img width="1847" height="862" alt="With tampering" src="https://github.com/user-attachments/assets/7444546c-519c-45b5-b4fd-cb0057f1b46b" />
 
-Add screenshots showing normal and alert outputs.
 
-2.8 Important implementation notes
+
+## 2.8 Important implementation notes
 
 Mention which features are implemented in the supplied code and which are not. In particular, the ZMPT101B is listed in the hardware requirements but is not read by the supplied program. The GPS information is displayed locally; the supplied code does not implement Wi-Fi dashboard transmission. If the code uses a timed demonstration alert, clearly label it as simulation behavior rather than actual theft detection.
 
