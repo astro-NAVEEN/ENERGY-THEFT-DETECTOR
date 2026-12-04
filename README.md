@@ -44,12 +44,14 @@ Explain that the system needs a calibrated threshold and appropriate filtering. 
 - Visual and audible alerts.
 - Low-cost prototype architecture.
 - Microcontroller-based implementation.
+
 4.7 Applications
 - Electricity distribution monitoring.
 - Smart energy monitoring prototypes.
 - Electrical equipment monitoring.
 - Remote infrastructure monitoring.
 - Educational IoT demonstrations.
+
 4.8 References
 
 Include the datasheets and documentation used for the ESP32, ACS712, ZMPT101B, NEO-6M GPS, MicroPython, and Wokwi.
