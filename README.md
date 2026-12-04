@@ -13,6 +13,7 @@ Explain the general limitations of conventional electricity monitoring, such as:
 - Limited remote monitoring.
 - Difficulty identifying certain abnormal conditions quickly.
 - Lack of integrated physical tamper monitoring.
+
 4.3 Proposed system
 
 Describe how the project combines current monitoring, physical tamper sensors, GPS, and alert indicators.
@@ -26,6 +27,7 @@ Explain the process:
 4. The system checks for physical tampering.
 5. The GPS module provides location information when available.
 6. The alert system indicates a detected abnormal condition.
+
 4.5 Mathematical explanation
 I(diff)=I_1-I_2.
 
